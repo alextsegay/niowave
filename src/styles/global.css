@@ -1,6 +1,7 @@
 @import './tokens.css';
 @import './base.css';
 @import './home.css';
+@import './about.css';
 
 /* ---------- App shell ---------- */
 .app {
