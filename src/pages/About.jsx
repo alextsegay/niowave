@@ -1,11 +1,24 @@
-import Section from '../components/ui/Section.jsx'
+import { useEffect } from 'react'
+import AboutHero from '../components/about/AboutHero.jsx'
+import WhoWeAre from '../components/about/WhoWeAre.jsx'
+import Philosophy from '../components/about/Philosophy.jsx'
+import Capabilities from '../components/about/Capabilities.jsx'
+import HowWeThink from '../components/about/HowWeThink.jsx'
+import ContactCta from '../components/sections/ContactCta.jsx'
 
 export default function About() {
+  useEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: 'auto' })
+  }, [])
+
   return (
-    <Section className="page">
-      <p className="page__eyebrow">About</p>
-      <h1 className="page__title">About</h1>
-      <p className="page__note">This route is scaffolded and ready for content.</p>
-    </Section>
+    <div className="about">
+      <AboutHero />
+      <WhoWeAre />
+      <Philosophy />
+      <Capabilities />
+      <HowWeThink />
+      <ContactCta />
+    </div>
   )
 }
